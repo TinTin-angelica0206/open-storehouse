@@ -1,0 +1,17 @@
+ipykernel==7.4.0
+ipython==9.17.1
+jupyterlab==4.6.4
+matplotlib==3.11.2
+mcp>=1,<2
+numpy==2.5.4
+opencv-python==5.0.0.93
+pandas==3.0.6
+Pillow==13.0.0
+requests==2.34.2
+scikit-learn==1.9.1
+scipy==1.18.1
+torch==2.14.1
+torchvision==0.29.1
+tqdm==4.70.1
+transformers==5.20.2
+ultralytics==8.4.183
